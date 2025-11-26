@@ -1,0 +1,10 @@
+# Gradle cache
+.gradle/
+build/
+
+# Local configuration
+local.properties
+
+# Android Studio profiling files
+*.hprof
+*.log
